@@ -1,5 +1,5 @@
 
-* Bios 安全性
+* BIOS 安全性
 
 * Portmaster
 
