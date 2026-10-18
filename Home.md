@@ -1,4 +1,11 @@
 
+* [外部連線檢查](https://github.com/vibe-man/security/wiki/%E5%A4%96%E9%83%A8%E9%80%A3%E7%B7%9A%E6%AA%A2%E6%9F%A5)
+
+* [設定檢查](https://github.com/vibe-man/security/wiki/%E8%A8%AD%E5%AE%9A%E6%AA%A2%E6%9F%A5)
+
+***
+
+
 * **WinRM 是 Windows Remote Management（Windows 遠端管理），讓管理員能從另一台電腦對這台執行指令。**
 
 
