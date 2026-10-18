@@ -1,1 +1,1 @@
-* [TERM]()
+* [TERM](https://github.com/vibe-man/security/wiki/TERM)
