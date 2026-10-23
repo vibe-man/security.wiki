@@ -16,4 +16,21 @@
 
 對你來說，最常碰到的情況是 Windows Update 的 KB 說明裡列出修了哪些 CVE，或 Defender 偵測名稱裡帶 CVE（代表攔到利用那個漏洞的檔案）。
 
+
+
 CVE 是全世界共通的主要編號，其他編號大多會對應回 CVE。不過你還是可能看到這幾種：
+
+
+| 編號 | 誰發的 | 例子 | 什麼時候會看到 |
+|---|---|---|---|
+| CVE | MITRE／CVE 計畫（主要） | `CVE-2017-11882` | 幾乎所有地方 |
+| KB／MSRC | 微軟 | `KB5031354` | Windows Update；一個 KB 可能修復多個 CVE |
+| GHSA | GitHub | `GHSA-xxxx-xxxx-xxxx` | npm、pip 套件漏洞；OSV-Scanner 會顯示 |
+| EUVD | 歐盟 ENISA | `EUVD-2025-12345` | 歐盟漏洞資料庫，2025 年起 |
+| CNVD／CNNVD | 中國 | `CNVD-2024-12345` | 中國廠商的漏洞公告 |
+| TVN | 台灣 TWCERT/CC | `TVN-202401001` | 台灣廠商產品的漏洞公告 |
+| JVN | 日本 | `JVN#12345678` | 日本廠商產品的漏洞公告 |
+| 廠商自己的編號 | Cisco、Fortinet 等 | `FG-IR-24-015` | 網路設備廠商發布的安全公告 |
+
+
+另外有兩個不是編號、但常一起出現的：CVSS 是嚴重程度分數，CISA KEV 是「已確認被實際攻擊利用」的 CVE 清單（https://www.cisa.gov/known-exploited-vulnerabilities-catalog ），排修補優先順序時很好用。
