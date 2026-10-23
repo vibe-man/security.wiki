@@ -1,4 +1,5 @@
 
+* [偵測覆蓋分析（detection coverage / gap analysis)}(https://github.com/vibe-man/security/wiki/gap-analysis)
 
 * [**CVE**](https://github.com/vibe-man/security/wiki/CVE)
 
